@@ -1,11 +1,11 @@
 # Loon 自動配置 - 此配置文件自動選擇網絡時延最低的節點，全程無需人工干預，完全自動化。
-# Date: 2026-08-22 16:32
+# Date: 2026-09-09 20:30
 # Author: https://t.me/iKeLee
 # 更多插件可前往 https://hub.kelee.one 安裝
 
 [General]
 ip-mode=dual
-ipv6-vif=auto
+ipv6-vif=off
 dns-server = 223.5.5.5,119.29.29.29,1.1.1.1,8.8.8.8,system
 doh-server = https://dns.alidns.com/dns-query,https://doh.pub/dns-query
 doh3-server = h3://cloudflare-dns.com/dns-query
