@@ -1,14 +1,14 @@
 # Loon 自動配置 - 此配置文件自動選擇網絡時延最低的節點，全程無需人工干預，完全自動化。
-# Date: 2026-12-25 16:36
+# Date: 2026-12-25 19:16
 # Author: https://t.me/iKeLee
 # 更多插件可前往 https://hub.kelee.one 安裝
 
 [General]
 ip-mode=dual
 ipv6-vif=off
-dns-server = 223.5.5.5,119.29.29.29,1.1.1.1,8.8.8.8
-doh-server = https://dns.alidns.com/dns-query,https://doh.pub/dns-query
-doh3-server = h3://cloudflare-dns.com/dns-query
+dns-server = 223.5.5.5,119.29.29.29,1.1.1.1,8.8.8.8,76.76.2.22,2606:1a40::22
+doh3-server = h3://dns.controld.com/1u20aqzxmg5
+doq-server = quic://1u20aqzxmg5.dns.controld.com
 hijack-dns = *:53
 sni-sniffing=true
 disable-stun=true
@@ -104,6 +104,8 @@ https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr, policy=DIRECT, tag=LAN, enable
 https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
 
 [Host]
+dns.controld.com = "76.76.2.22,2606:1a40::22"
+1u20aqzxmg5.dns.controld.com = "76.76.2.22,2606:1a40::22"
 
 [Rewrite]
 
