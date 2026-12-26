@@ -1,5 +1,5 @@
 # Loon 自動配置 - 此配置文件自動選擇網絡時延最低的節點，全程無需人工干預，完全自動化。
-# Date: 2026-12-26 17:19
+# Date: 2026-12-26 17:28
 # Author: https://t.me/iKeLee
 # 更多插件可前往 https://hub.kelee.one 安裝
 
@@ -101,7 +101,7 @@ https://rule.kelee.one/Loon/UnionPay.lsr, policy=DIRECT, tag=銀聯, enabled=tru
 https://rule.kelee.one/Loon/ViuTV.lsr, policy=香港時延優選, tag=ViuTV, enabled=true
 https://rule.kelee.one/Loon/Weibo.lsr, policy=DIRECT, tag=WeChat, enabled=true
 https://kelee.one/Tool/Loon/Lsr/LAN_SPLITTER.lsr, policy=DIRECT, tag=LAN, enabled=true
-https://raw.githubusercontent.com/Enterpr1se/ProxyResource/refs/heads/main/Tool/Loon/Lcf/rules/CN.lcf, policy=DIRECT, tag=CN DOMAIN, enabled=true
+https://rule.kelee.one/Loon/China.lsr, policy=DIRECT, tag=China, enabled=true
 https://kelee.one/Tool/Loon/Lsr/REGION_SPLITTER.lsr, policy=DIRECT, tag=CN REGION, enabled=true
 
 [Host]
