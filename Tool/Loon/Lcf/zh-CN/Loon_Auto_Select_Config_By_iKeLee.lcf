@@ -1,5 +1,5 @@
 # Loon 自動配置 - 此配置文件自動選擇網絡時延最低的節點，全程無需人工干預，完全自動化。
-# Date: 2026-12-26 17:52
+# Date: 2026-12-26 17:53
 # Author: https://t.me/iKeLee
 # 更多插件可前往 https://hub.kelee.one 安裝
 
@@ -121,6 +121,8 @@ servicewechat.com = server:https://dns.alidns.com/dns-query
 *.servicewechat.com = server:https://dns.alidns.com/dns-query
 wechatpay.com = server:https://dns.alidns.com/dns-query
 *.wechatpay.com = server:https://dns.alidns.com/dns-query
+qq.com = server:https://dns.alidns.com/dns-query
+*.qq.com = server:https://dns.alidns.com/dns-query
 
 [Rewrite]
 
